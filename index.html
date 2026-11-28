@@ -157,6 +157,31 @@ footer ul{list-style:none;display:grid;gap:8px}
 .topbar a{color:#fff;font-weight:600;text-decoration:underline}
 .nav .btn-ghost{color:var(--head);padding:9px 16px}
 
+
+.ind-posters{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+@media(max-width:900px){.ind-posters{grid-template-columns:1fr}}
+.ip{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.ip .ph{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:var(--panel2);border-bottom:1px solid var(--line)}
+.ip .ph .rank{font-family:"Source Serif 4",Georgia,serif;font-weight:700;color:#F2CF73;letter-spacing:.12em;font-size:.82rem}
+.ip .pb{padding:20px}
+.ip h3{font-family:"Source Serif 4",Georgia,serif;font-size:1.5rem;margin-bottom:4px}
+.ip .targets{color:var(--muted);font-size:.92rem}
+.ip .meta{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+.ip .meta div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.ip .meta b{display:block;color:#fff;font-size:1rem}
+.ip .meta span{font-size:.74rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+@media(max-width:520px){.ip .meta{grid-template-columns:1fr 1fr}}
+.ip dl{display:grid;grid-template-columns:132px 1fr;gap:10px 14px;font-size:.9rem}
+.ip dt{color:var(--dim);font-weight:600;font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;padding-top:2px}
+.ip dd{color:var(--ink)}
+@media(max-width:520px){.ip dl{grid-template-columns:1fr;gap:2px}.ip dd{margin-bottom:8px}}
+.ip .line{margin-top:16px;background:var(--green-lt);border-left:3px solid var(--green);padding:12px 14px;border-radius:0 8px 8px 0;font-size:.92rem;color:#fff;font-style:italic}
+.ip .watch{margin-top:10px;font-size:.82rem;color:#F2CF73}
+.ip .pf{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 20px;border-top:1px solid var(--line);margin-top:auto;font-size:.8rem;color:var(--dim);flex-wrap:wrap}
+.ip .pf .labs{display:flex;gap:4px;flex-wrap:wrap}
+.ip .pf .labs span{background:var(--bg);border:1px solid var(--line2);border-radius:4px;padding:2px 6px;font-size:.72rem;color:var(--ink)}
+.ip .pf a.btn{padding:8px 14px;font-size:.85rem;white-space:nowrap}
+
 /* ===== Exchange ===== */
 .x-hero{padding:64px 0 36px;border-bottom:1px solid var(--line);background:radial-gradient(900px 380px at 85% 0%,rgba(60,196,143,.10),transparent 70%)}
 .x-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
@@ -283,13 +308,13 @@ footer ul{list-style:none;display:grid;gap:8px}
           </defs>
           <!-- paths -->
           <g fill="none" stroke="#2C4A66" stroke-width="1.5">
-            <path id="pa1" d="M178 88 C 230 88, 240 210, 268 210"/>
-            <path id="pa2" d="M178 168 C 225 168, 240 210, 268 210"/>
-            <path id="pa3" d="M178 248 C 225 248, 240 210, 268 210"/>
-            <path id="pa4" d="M178 328 C 230 328, 240 210, 268 210"/>
-            <path id="pb1" d="M332 210 C 370 210, 370 78, 408 78"/>
-            <path id="pb2" d="M332 210 L 408 210"/>
-            <path id="pb3" d="M332 210 C 370 210, 370 342, 408 342"/>
+            <path id="pa1" d="M178 88 C 230 88, 240 210, 254 210"/>
+            <path id="pa2" d="M178 168 C 225 168, 240 210, 254 210"/>
+            <path id="pa3" d="M178 248 C 225 248, 240 210, 254 210"/>
+            <path id="pa4" d="M178 328 C 230 328, 240 210, 254 210"/>
+            <path id="pb1" d="M346 210 C 380 210, 375 78, 408 78"/>
+            <path id="pb2" d="M346 210 L 408 210"/>
+            <path id="pb3" d="M346 210 C 380 210, 375 342, 408 342"/>
           </g>
           <!-- moving dots -->
           <g fill="#3CC48F">
@@ -309,11 +334,11 @@ footer ul{list-style:none;display:grid;gap:8px}
             <g transform="translate(8,302)"><rect width="170" height="52" rx="10" fill="#163049" stroke="#2C4A66"/><rect x="12" y="13" width="26" height="26" rx="7" fill="rgba(60,196,143,.14)"/><g transform="translate(18,19) scale(.58)" color="#3CC48F"><use href="#i-check" width="24" height="24"/></g><text x="50" y="24" fill="#fff" font-size="13" font-weight="600">Jobs &amp; invoices</text><text x="50" y="40" fill="#9AACBF" font-size="11">ServiceTitan · QuickBooks</text></g>
           </g>
           <!-- center -->
-          <circle cx="300" cy="210" r="46" fill="#0B1A2B" stroke="#3CC48F" stroke-width="1.5"/>
-          <circle cx="300" cy="210" r="46" fill="none" stroke="#3CC48F" stroke-opacity=".35"><animate attributeName="r" values="46;60;46" dur="3s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".35;0;.35" dur="3s" repeatCount="indefinite"/></circle>
-          <g transform="translate(276,184)" color="#E3EAF1"><use href="#tree" width="48" height="48"/></g>
-          <text x="300" y="282" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="13" font-weight="600">Data Tree</text>
-          <text x="300" y="298" text-anchor="middle" fill="#9AACBF" font-family="Inter, sans-serif" font-size="11">Names &amp; personal info removed</text>
+          <circle cx="300" cy="210" r="60" fill="#0B1A2B" stroke="#3CC48F" stroke-width="2"/>
+          <circle cx="300" cy="210" r="60" fill="none" stroke="#3CC48F" stroke-opacity=".35"><animate attributeName="r" values="60;76;60" dur="3s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".35;0;.35" dur="3s" repeatCount="indefinite"/></circle>
+          <g transform="translate(264,172)" color="#E3EAF1"><use href="#tree" width="72" height="72"/></g>
+          <text x="300" y="296" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="13" font-weight="600">Data Tree</text>
+          <text x="300" y="312" text-anchor="middle" fill="#9AACBF" font-family="Inter, sans-serif" font-size="11">Names &amp; personal info removed</text>
           <!-- right: buyers -->
           <g font-family="Inter, sans-serif">
             <g transform="translate(408,40)"><rect width="184" height="76" rx="10" fill="#163049" stroke="#2C4A66"/><text x="14" y="24" fill="#9AACBF" font-size="11">Buyer A · AI lab</text>
@@ -657,7 +682,7 @@ footer ul{list-style:none;display:grid;gap:8px}
       <h1 style="font-size:clamp(2.2rem,4.8vw,3.4rem)">What AI buyers want right now.</h1>
       <p class="lead" style="margin-top:14px">The wanted board for business owners, sales reps and referral partners. See which buyers are looking for which kinds of businesses, what they say they pay, and the latest deals. Check back weekly.</p>
       <div class="x-stats">
-        <div class="x-stat"><b id="x-n">0</b><span>active wanted posters</span></div>
+        <div class="x-stat"><b>12</b><span>business types on the wanted board</span></div>
         <div class="x-stat"><b>$1B</b><span>committed by one buyer (micro1) for company data over 12 months</span></div>
         <div class="x-stat"><b>$10M</b><span>Google's court-approved purchase of Spirit Airlines' data, Nov 2026</span></div>
         <div class="x-stat"><b>Email + Chat + CRM</b><span>the most-requested combination</span></div>
@@ -669,11 +694,22 @@ footer ul{list-style:none;display:grid;gap:8px}
   <section style="padding-top:48px">
     <div class="wrap">
       <div style="display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap">
-        <div><p class="kicker">Wanted posters</p><h2>Who's buying, and what they want</h2></div>
-        <a href="#apply" class="btn btn-primary">See Which Posters You Match</a>
+        <div><p class="kicker">Wanted posters · Who to call today</p><h2>The 12 business types data labs want most</h2>
+        <p class="muted" style="margin-top:8px;max-width:640px">Your daily call list. Each poster tells you exactly which businesses to contact, who to ask for, what software to listen for, and what to say.</p></div>
+        <a href="#partners" class="btn btn-primary">Refer a Business</a>
       </div>
       <div class="x-filters" id="x-filters" style="margin-top:22px"></div>
-      <div class="posters" id="posters"></div>
+      <div class="ind-posters" id="posters"></div>
+      <p class="x-note">"Matching data labs" are buyer programs we track whose published requirements include this kind of business. Demand ratings are Data Tree Lab's assessment based on those programs. Buyer names are kept private. Nothing here is an offer, and no payment is guaranteed.</p>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <p class="kicker">Data lab profiles</p>
+      <h2>What each data lab is looking for</h2>
+      <p class="muted" style="margin-top:8px;max-width:640px">The buyers behind the posters, kept anonymous. Ranges come from each buyer's own published materials or reported deals.</p>
+      <div class="posters" id="labs" style="margin-top:26px"></div>
       <p class="x-note">Buyer names are kept private. Ranges and requirements come from each buyer's own published materials or reported deals, on the date shown. They are not offers from Data Tree Lab or the buyer, and actual payments are often below published ranges. Buyers listed are not affiliated with Data Tree Lab and have not endorsed us.</p>
     </div>
   </section>
@@ -892,6 +928,71 @@ const SCHEDULE_URL = "";       // e.g. your Calendly link; shows a "Pick a Time"
 
 /* ================= EXCHANGE DATA: edit this block weekly ================= */
 const X_UPDATED="Nov 21, 2026";
+
+/* Industry wanted posters: the 12 business types to target. labs = Data Lab numbers whose published rules include this type. */
+const IND_POSTERS=[
+ {name:"Law Firms",cat:"pro",heat:5,targets:"Personal injury, family law, estate planning, business, real estate and employment firms",size:"10+ staff",years:"3+ yrs",labs:[1,2,3,4,5,6,7],
+  ask:"Managing partner, firm administrator or office manager",software:"Clio, MyCase, PracticePanther, Filevine, Outlook or Gmail, Teams",
+  find:"State bar directory, Avvo, Martindale, Google Maps \"law firm near me\", local bar association events",
+  line:"Your firm's case workflows, not client files, are something AI companies are paying for. Can I show you what firms your size are being offered?",
+  watch:"Privileged and client-confidential material is always excluded."},
+ {name:"Accounting & CPA Firms",cat:"pro",heat:5,targets:"CPA firms, bookkeeping firms, tax practices, fractional CFO firms",size:"15+ staff",years:"3+ yrs",labs:[1,2,3,4,5,6,7],
+  ask:"Managing partner or practice owner",software:"QuickBooks, Karbon, Canopy, CCH, Thomson Reuters, Drata, Outlook",
+  find:"State CPA society directory, Google Maps, LinkedIn \"managing partner CPA\", local chamber of commerce",
+  line:"AI companies want to learn how real accounting firms run tax season and client engagements. Your process records could be worth real money.",
+  watch:"Client tax returns and financial account details are excluded."},
+ {name:"Medical & Dental Practices",cat:"health",heat:4,targets:"Multi-provider medical groups, dental groups, physical therapy, chiropractic, med spas",size:"15+ staff",years:"3+ yrs",labs:[1,2,3,4,5,6,7],
+  ask:"Practice owner, practice manager or office administrator",software:"Athenahealth, eClinicalWorks, Dentrix, Open Dental, Kareo, Weave",
+  find:"Google Maps by specialty, state medical or dental board lookups, healthcare MSO and DSO directories",
+  line:"We help practices license their admin workflows (scheduling, billing, operations), never patient records, to AI companies.",
+  watch:"Patient health information (HIPAA) is never included. Admin and operations only."},
+ {name:"Insurance Agencies & Financial Advisors",cat:"pro",heat:4,targets:"Independent insurance agencies, wealth management, RIAs, mortgage brokers",size:"15+ staff",years:"3+ yrs",labs:[1,2,3,4,5,6,7],
+  ask:"Agency principal, owner or COO",software:"Applied Epic, AMS360, HawkSoft, Redtail, Wealthbox, Salesforce",
+  find:"State insurance license lookups, Google Maps, LinkedIn \"agency principal\", Trusted Choice directory",
+  line:"Your agency's quoting, servicing and claims workflows are exactly what AI data labs are licensing right now.",
+  watch:"Customer policy and account details are excluded."},
+ {name:"HVAC, Plumbing & Electrical Contractors",cat:"trades",heat:4,targets:"Residential and commercial HVAC, plumbing, electrical, roofing and solar contractors",size:"20+ staff",years:"3+ yrs",labs:[1,2,3,4,5,7],
+  ask:"Owner, general manager or operations manager",software:"ServiceTitan, Housecall Pro, Jobber, FieldEdge, QuickBooks",
+  find:"Google Maps, state contractor license board, Angi, BBB, local trade associations (ACCA, PHCC)",
+  line:"Running ServiceTitan or Housecall Pro? Years of dispatch and job records are something AI companies are paying contractors for.",
+  watch:"Customer home addresses and payment details are excluded."},
+ {name:"Engineering Firms",cat:"trades",heat:4,targets:"Civil, structural, MEP, environmental and surveying firms",size:"20+ staff",years:"5+ yrs",labs:[1,2,3,4,5,7],
+  ask:"Principal, owner or director of operations",software:"AutoCAD, Revit, Civil 3D, Deltek, Procore, SharePoint",
+  find:"State engineering license board, ACEC member directory, LinkedIn \"principal engineer\", Google Maps",
+  line:"Your project files and design-change history show AI how real engineering gets done. Firms like yours are being paid to license it.",
+  watch:"Check client contracts for confidentiality before sharing project files."},
+ {name:"Architecture & Construction Firms",cat:"trades",heat:3,targets:"Architects, general contractors, design-build firms, specialty subcontractors",size:"20+ staff",years:"5+ yrs",labs:[1,2,3,4,5,7],
+  ask:"Owner, principal or project executive",software:"Procore, Buildertrend, AutoCAD, Revit, Bluebeam, Sage",
+  find:"State contractor and architecture boards, AGC and AIA chapters, Google Maps, permit records",
+  line:"Bids, RFIs, change orders and job-site communication are valuable training data. We shop it to several buyers for you.",
+  watch:"Exclude client-confidential drawings where contracts restrict sharing."},
+ {name:"Manufacturers",cat:"industrial",heat:3,targets:"Small and mid-size manufacturers, machine shops, fabricators, food and packaging plants",size:"50+ staff",years:"5+ yrs",labs:[1,2,3,4,5,6,7],
+  ask:"Owner, plant manager or COO",software:"Epicor, SAP Business One, NetSuite, Plex, JobBOSS, SharePoint",
+  find:"ThomasNet, state manufacturers associations, Google Maps industrial parks, LinkedIn \"plant manager\"",
+  line:"Your quality files, work orders and ERP history show how real production runs. AI companies are licensing exactly that.",
+  watch:"Trade secrets and customer pricing can be excluded."},
+ {name:"Logistics, Trucking & Freight",cat:"industrial",heat:3,targets:"Trucking companies, freight brokers, 3PLs, distribution and warehousing",size:"30+ staff",years:"3+ yrs",labs:[1,2,3,4,5,6,7],
+  ask:"Owner, president or operations director",software:"McLeod, TMW, Samsara, Motive, DAT, Descartes",
+  find:"FMCSA carrier lookup, DAT and Truckstop directories, Google Maps, LinkedIn \"freight broker owner\"",
+  line:"Dispatch, load-planning and customer-service records are in demand from AI data labs. Let us shop yours.",
+  watch:"Driver personal information is excluded."},
+ {name:"Real Estate & Property Management",cat:"pro",heat:3,targets:"Brokerages, property management companies, title and escrow offices",size:"20+ staff",years:"3+ yrs",labs:[1,2,3,4,5,6,7],
+  ask:"Broker-owner, managing broker or operations director",software:"AppFolio, Buildium, Yardi, Follow Up Boss, Dotloop, kvCORE",
+  find:"State real estate license lookup, local REALTOR association, Google Maps, NARPM directory",
+  line:"Leasing, maintenance and transaction workflows from your systems are something AI companies want to license.",
+  watch:"Tenant and client personal data are excluded."},
+ {name:"Software & Tech Companies",cat:"tech",heat:4,targets:"SaaS companies, IT and managed service providers, dev agencies, closed startups",size:"10+ staff",years:"2+ yrs",labs:[1,2,3,5,7,9],
+  ask:"Founder, CEO or CTO",software:"GitHub, Jira, Slack, Linear, Notion, Zendesk, HubSpot",
+  find:"LinkedIn, Crunchbase, local tech meetups, startup shutdown announcements",
+  line:"Your code history, tickets and Slack are among the most sought-after data in AI right now, even if the company has closed.",
+  watch:"Contractor-written code needs a written IP assignment."},
+ {name:"Marketing Agencies & Consulting Firms",cat:"pro",heat:3,targets:"Marketing and ad agencies, management consultants, staffing and recruiting firms",size:"20+ staff",years:"3+ yrs",labs:[1,2,3,4,5,6,7],
+  ask:"Founder, managing director or COO",software:"HubSpot, Asana, Monday, Slack, Google Workspace, Salesforce",
+  find:"Clutch, UpRanked, LinkedIn \"agency owner\", local AMA chapters, Google Maps",
+  line:"Agencies run on email, Slack and project boards: exactly the records AI data labs are paying for.",
+  watch:"Client deliverables under NDA can be excluded."},
+];
+
 const POSTERS=[
  {buyer:"Data Lab 1",tags:["operating"],title:"Established companies, 30+ staff",range:"$100K – $3M+",note:"Published tiers: $100K–$500K qualified; $500K–$3M large datasets; $3M+ highly unique",heat:5,
   wants:["Slack / Teams","Email","CRM","SOPs","Support tickets"],req:["30+ employees","Mostly English records","US companies first"],ind:["all"]},
@@ -1020,27 +1121,37 @@ $("pform").addEventListener("submit",e=>{
 
 /* ================= EXCHANGE RENDER ================= */
 (function(){
-  $("x-updated").textContent=X_UPDATED; $("x-n").textContent=POSTERS.length;
+  $("x-updated").textContent=X_UPDATED;
   const tick=DEALS.map(d=>`<span><b>${d[0]}</b> ${d[1].replace(/<[^>]+>/g,"")}<i>${d[2]}</i></span>`).join("");
   $("x-ticker").innerHTML=tick+tick;
-  const F=[["all","All buyers"],["legal","Law firms"],["field","HVAC & field service"],["accounting","Accounting & finance"],["health","Healthcare"],["software","Software"],["closed","Closed companies"]];
+  const F=[["all","All 12"],["pro","Professional services"],["health","Healthcare"],["trades","Trades & construction"],["industrial","Industrial"],["tech","Tech"]];
   let cur="all";
   $("x-filters").innerHTML=F.map(f=>`<button data-f="${f[0]}" class="${f[0]==="all"?"on":""}">${f[1]}</button>`).join("");
   $("x-filters").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.f;
     $("x-filters").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));draw();});
   function heat(n){let h="";for(let i=1;i<=5;i++)h+=`<i class="${i<=n?"on":""}"></i>`;return `<span class="heat">${h}<span style="margin-left:6px">${["","Low","Steady","Active","High","Very high"][n]} demand</span></span>`}
   function draw(){
-    const list=POSTERS.filter(p=>cur==="all"||(cur==="closed"?p.tags.includes("closed"):(p.ind.includes(cur)||p.ind.includes("all"))));
-    $("posters").innerHTML=list.map(p=>`<div class="poster">
-      <div class="ph"><span class="wanted">WANTED</span>${heat(p.heat)}</div>
-      <div class="pb"><div class="who">${p.buyer}</div><h3>${p.title}</h3>
+    const list=IND_POSTERS.map((p,i)=>({...p,rank:i+1})).filter(p=>cur==="all"||p.cat===cur);
+    $("posters").innerHTML=list.map(p=>`<div class="ip">
+      <div class="ph"><span class="rank">WANTED · #${p.rank}</span>${heat(p.heat)}</div>
+      <div class="pb"><h3>${p.name}</h3><div class="targets">${p.targets}</div>
+        <div class="meta"><div><span>Size</span><b>${p.size}</b></div><div><span>History</span><b>${p.years}</b></div><div><span>Data labs</span><b>${p.labs.length} matching</b></div></div>
+        <dl><dt>Ask for</dt><dd>${p.ask}</dd><dt>Good-lead software</dt><dd>${p.software}</dd><dt>Where to find</dt><dd>${p.find}</dd></dl>
+        <div class="line">"${p.line}"</div>
+        <div class="watch">⚠ ${p.watch}</div></div>
+      <div class="pf"><span>Wanted by Data Labs ${p.labs.join(", ")}</span><a href="#partners" class="btn btn-primary">Refer One</a></div>
+    </div>`).join("");
+  }
+  draw();
+  function heat2(n){return heat(n)}
+  $("labs").innerHTML=POSTERS.map(p=>`<div class="poster">
+      <div class="ph"><span class="wanted">${p.buyer.toUpperCase()}</span>${heat2(p.heat)}</div>
+      <div class="pb"><h3>${p.title}</h3>
         <div class="range">${p.range}<small>${p.note}</small></div>
         <div class="tags">${p.wants.map(w=>`<span>${w}</span>`).join("")}</div>
         <ul>${p.req.map(r=>`<li>${r}</li>`).join("")}</ul></div>
       <div class="pf"><span>Checked ${X_UPDATED}</span><a href="#apply" class="btn btn-primary">Do I Match?</a></div>
-    </div>`).join("")||`<p class="muted">No posters in this category this week. Get alerts below.</p>`;
-  }
-  draw();
+    </div>`).join("");
   const bars=(el,arr)=>{const m=Math.max(...arr.map(a=>a[1]));$(el).innerHTML=arr.map(a=>`<div class="brow"><span>${a[0]}</span><div class="btrack"><div class="bfill" style="width:${a[1]/m*100}%"></div></div><em>${a[1]}</em></div>`).join("")};
   bars("x-types",TYPES);bars("x-inds",INDS);
   $("x-deals").innerHTML=DEALS.map(d=>`<div class="deal"><div class="amt">${d[0]}</div><div><p>${d[1]}</p><p style="font-size:.78rem;color:var(--dim);margin-top:2px">${d[2]}</p></div></div>`).join("");
