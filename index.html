@@ -674,7 +674,7 @@ footer ul{list-style:none;display:grid;gap:8px}
       </div>
       <div class="x-filters" id="x-filters" style="margin-top:22px"></div>
       <div class="posters" id="posters"></div>
-      <p class="x-note">Ranges and requirements are taken from each buyer's own published materials or reported deals, on the date shown. They are not offers from Data Tree Lab or the buyer, and actual payments are often below published ranges. Companies named are not affiliated with Data Tree Lab and have not endorsed us. Always confirm current terms.</p>
+      <p class="x-note">Buyer names are kept private. Ranges and requirements come from each buyer's own published materials or reported deals, on the date shown. They are not offers from Data Tree Lab or the buyer, and actual payments are often below published ranges. Buyers listed are not affiliated with Data Tree Lab and have not endorsed us.</p>
     </div>
   </section>
 
@@ -893,24 +893,24 @@ const SCHEDULE_URL = "";       // e.g. your Calendly link; shows a "Pick a Time"
 /* ================= EXCHANGE DATA: edit this block weekly ================= */
 const X_UPDATED="Nov 21, 2026";
 const POSTERS=[
- {buyer:"micro1",type:"Data lab",tags:["operating"],title:"Established companies, 30+ staff",range:"$100K – $3M+",note:"Published tiers: $100K–$500K qualified; $500K–$3M large datasets; $3M+ highly unique",heat:5,
-  wants:["Slack / Teams","Email","CRM","SOPs","Support tickets"],req:["30+ employees","Mostly English records","US companies first"],src:"https://www.micro1.ai/company-referral",ind:["all"]},
- {buyer:"Polyshares",type:"Data buyer",tags:["operating"],title:"Any business with real operating history",range:"$100K – $2M",note:"Typical deals, paid net 30–60 days after approval",heat:4,
-  wants:["Slack / Teams","Email","Drive","CRM","Tickets","Call recordings","ERP"],req:["History depth matters more than headcount","No fee to the seller"],src:"https://polyshares.com/data-licensing",ind:["all"]},
- {buyer:"Handshake AI",type:"Data lab",tags:["operating"],title:"Companies with 20+ full-time staff",range:"$100K – $4M+",note:"Buyer's own claim; its estimates are indicative only",heat:4,
-  wants:["Gmail / Outlook","Slack","Google Drive","QuickBooks / NetSuite","ServiceTitan","AutoCAD"],req:["20+ full-time staff","3+ years of records"],src:"https://joinhandshake.com/ai/data-partnerships/license/",ind:["all","field","accounting"]},
- {buyer:"Mode (BizBuyData)",type:"Data buyer",tags:["operating"],title:"Law firms 10+ staff · Accounting & medical 15+",range:"Not published",note:"Smaller minimums for law, accounting, medical and finance firms",heat:4,
-  wants:["Email","Documents","Chat","Call recordings","CRM","Billing"],req:["10+ staff for law firms","15+ for accounting, medical, finance","50+ for most others","US, Canada, UK, Australia"],src:"https://bizbuydata.com/50k",ind:["legal","accounting","health"]},
- {buyer:"Scale AI",type:"AI data company",tags:["operating"],title:"Companies with 40+ employees",range:"$10K – $1M+",note:"\"Illustrative\" range; can be a recurring partnership",heat:3,
-  wants:["Slack / Teams","Email & calendar","Docs & Drive","Jira / Notion","Salesforce / HubSpot","ServiceNow / SAP"],req:["40+ employees preferred","Only structured, de-identified records"],src:"https://scale.com/data-partnership",ind:["all","software"]},
- {buyer:"Mercor",type:"Data lab",tags:["operating"],title:"8 priority industries",range:"Not published",note:"Paid by wire 2–4 weeks after signing; no fees to seller",heat:3,
-  wants:["Data from 100+ business tools"],req:["Legal, healthcare, finance & insurance","Professional services, manufacturing","Retail, real estate, logistics"],src:"https://www.mercor.com/data/",ind:["legal","health","accounting"]},
- {buyer:"Patronus AI",type:"AI company",tags:["operating","closed"],title:"Company records & codebases, operating or closed",range:"Priced after sample",note:"Written offer after a sample review under NDA; non-exclusive license",heat:3,
-  wants:["Email","Documents","Orders & invoices","Tickets","Source code"],req:["Proof of ownership or authorization","Operating, closing or closed companies"],src:"https://data.patronus.ai/",ind:["all","software"]},
- {buyer:"Turing (Project Lazarus)",type:"AI company",tags:["closed"],title:"Closed companies, 50+ staff at peak",range:"Up to $1M",note:"Per one payment, as reported by a third party",heat:2,
-  wants:["Full company operating record"],req:["Company has shut down","~50+ staff at peak"],src:"https://lazarus.turing.com/get-in-touch",ind:["all"]},
- {buyer:"SimpleClosure AssetHub",type:"Marketplace",tags:["closed","operating"],title:"Closed or winding-down startups",range:"$10K – $100K",note:"Range of past deals, as reported",heat:2,
-  wants:["Source code","Workspace data (Slack, Drive)"],req:["Startups at any stage, now including operating companies"],src:"https://simpleclosure.com/product/assethub/",ind:["software"]},
+ {buyer:"Data Lab 1",tags:["operating"],title:"Established companies, 30+ staff",range:"$100K – $3M+",note:"Published tiers: $100K–$500K qualified; $500K–$3M large datasets; $3M+ highly unique",heat:5,
+  wants:["Slack / Teams","Email","CRM","SOPs","Support tickets"],req:["30+ employees","Mostly English records","US companies first"],ind:["all"]},
+ {buyer:"Data Lab 2",tags:["operating"],title:"Any business with real operating history",range:"$100K – $2M",note:"Typical deals, paid net 30–60 days after approval",heat:4,
+  wants:["Slack / Teams","Email","Drive","CRM","Tickets","Call recordings","ERP"],req:["History depth matters more than headcount","No fee to the seller"],ind:["all"]},
+ {buyer:"Data Lab 3",tags:["operating"],title:"Companies with 20+ full-time staff",range:"$100K – $4M+",note:"Buyer's own claim; its estimates are indicative only",heat:4,
+  wants:["Gmail / Outlook","Slack","Google Drive","QuickBooks / NetSuite","ServiceTitan","AutoCAD"],req:["20+ full-time staff","3+ years of records"],ind:["all","field","accounting"]},
+ {buyer:"Data Lab 4",tags:["operating"],title:"Law firms 10+ staff · Accounting & medical 15+",range:"Not published",note:"Smaller minimums for law, accounting, medical and finance firms",heat:4,
+  wants:["Email","Documents","Chat","Call recordings","CRM","Billing"],req:["10+ staff for law firms","15+ for accounting, medical, finance","50+ for most others","US, Canada, UK, Australia"],ind:["legal","accounting","health"]},
+ {buyer:"Data Lab 5",tags:["operating"],title:"Companies with 40+ employees",range:"$10K – $1M+",note:"\"Illustrative\" range; can be a recurring partnership",heat:3,
+  wants:["Slack / Teams","Email & calendar","Docs & Drive","Jira / Notion","Salesforce / HubSpot","ServiceNow / SAP"],req:["40+ employees preferred","Only structured, de-identified records"],ind:["all","software"]},
+ {buyer:"Data Lab 6",tags:["operating"],title:"8 priority industries",range:"Not published",note:"Paid by wire 2–4 weeks after signing; no fees to seller",heat:3,
+  wants:["Data from 100+ business tools"],req:["Legal, healthcare, finance & insurance","Professional services, manufacturing","Retail, real estate, logistics"],ind:["legal","health","accounting"]},
+ {buyer:"Data Lab 7",tags:["operating","closed"],title:"Company records & codebases, operating or closed",range:"Priced after sample",note:"Written offer after a sample review under NDA; non-exclusive license",heat:3,
+  wants:["Email","Documents","Orders & invoices","Tickets","Source code"],req:["Proof of ownership or authorization","Operating, closing or closed companies"],ind:["all","software"]},
+ {buyer:"Data Lab 8",tags:["closed"],title:"Closed companies, 50+ staff at peak",range:"Up to $1M",note:"Per one payment, as reported by a third party",heat:2,
+  wants:["Full company operating record"],req:["Company has shut down","~50+ staff at peak"],ind:["all"]},
+ {buyer:"Data Lab 9",tags:["closed","operating"],title:"Closed or winding-down startups",range:"$10K – $100K",note:"Range of past deals, as reported",heat:2,
+  wants:["Source code","Workspace data (Slack, Drive)"],req:["Startups at any stage, now including operating companies"],ind:["software"]},
 ];
 const TYPES=[["Email",6],["Team chat",6],["Documents & files",6],["Customer records (CRM)",5],["Accounting & billing",5],["Support tickets",4],["SOPs & wikis",4],["Projects & tasks",3],["Design & CAD",3],["Call recordings",2]];
 const INDS=[["Legal",4],["Healthcare & medical",3],["Accounting & finance",3],["Software & code",3],["Field service & trades",2],["Manufacturing",2],["Engineering",1],["Logistics",1],["Real estate",1]];
@@ -1033,11 +1033,11 @@ $("pform").addEventListener("submit",e=>{
     const list=POSTERS.filter(p=>cur==="all"||(cur==="closed"?p.tags.includes("closed"):(p.ind.includes(cur)||p.ind.includes("all"))));
     $("posters").innerHTML=list.map(p=>`<div class="poster">
       <div class="ph"><span class="wanted">WANTED</span>${heat(p.heat)}</div>
-      <div class="pb"><div class="who">${p.buyer} · ${p.type}</div><h3>${p.title}</h3>
+      <div class="pb"><div class="who">${p.buyer}</div><h3>${p.title}</h3>
         <div class="range">${p.range}<small>${p.note}</small></div>
         <div class="tags">${p.wants.map(w=>`<span>${w}</span>`).join("")}</div>
         <ul>${p.req.map(r=>`<li>${r}</li>`).join("")}</ul></div>
-      <div class="pf"><span>Checked ${X_UPDATED} · <a href="${p.src}" target="_blank" rel="noopener">Source ↗</a></span><a href="#apply" class="btn btn-primary">Do I Match?</a></div>
+      <div class="pf"><span>Checked ${X_UPDATED}</span><a href="#apply" class="btn btn-primary">Do I Match?</a></div>
     </div>`).join("")||`<p class="muted">No posters in this category this week. Get alerts below.</p>`;
   }
   draw();
