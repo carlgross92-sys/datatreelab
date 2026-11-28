@@ -238,9 +238,54 @@ footer ul{list-style:none;display:grid;gap:8px}
 .xbadge{display:inline-block;background:#F2A65A;color:#0B1A2B;font-size:.68rem;font-weight:700;border-radius:4px;padding:2px 6px;margin-left:6px;vertical-align:2px}
 
 
+
+/* ===== Offer examples ===== */
+.ex-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.ex-tabs button{background:var(--panel);border:1px solid var(--line2);color:var(--ink);border-radius:10px;padding:12px 16px;font:inherit;font-size:.95rem;cursor:pointer;text-align:left;line-height:1.3}
+.ex-tabs button small{display:block;color:var(--muted);font-size:.76rem}
+.ex-tabs button.on{background:var(--green-lt);border-color:var(--green);color:#fff}
+.ex-tabs button.on small{color:#B9E9D5}
+.ex-profile{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:18px}
+.ex-profile b{color:#fff;font-size:1.05rem}
+.ex-profile span{color:var(--muted);font-size:.9rem}
+.ex-offers{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media(max-width:1000px){.ex-offers{grid-template-columns:repeat(2,1fr)}}
+.eo{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;position:relative;display:flex;flex-direction:column}
+.eo.first{border-style:dashed}
+.eo.pick{border:2px solid var(--green);background:linear-gradient(180deg,rgba(60,196,143,.08),var(--panel) 40%)}
+.eo .tag{position:absolute;top:-11px;left:14px;font-size:.7rem;font-weight:700;padding:3px 9px;border-radius:4px;letter-spacing:.02em}
+.eo.pick .tag{background:var(--btn);color:#fff}
+.eo.first .tag{background:#3A4E63;color:#E3EAF1}
+.eo .who{font-size:.82rem;color:var(--muted);font-weight:600}
+.eo .amt{font-family:"Source Serif 4",Georgia,serif;font-size:1.55rem;font-weight:700;color:#fff;margin-top:2px;line-height:1.15}
+.eo.pick .amt{color:var(--green)}
+.eo .tot{font-size:.8rem;color:var(--muted);min-height:1.2em}
+.eo dl{display:grid;grid-template-columns:auto 1fr;gap:7px 10px;margin-top:12px;font-size:.82rem;border-top:1px solid var(--line);padding-top:12px}
+.eo dt{color:var(--muted)}.eo dd{text-align:right;color:#fff;font-weight:600}
+.eo dd.bad{color:#F2A65A}.eo dd.good{color:var(--green)}
+.ex-result{display:grid;grid-template-columns:1fr auto 1fr 1.4fr;gap:18px;align-items:center;margin-top:18px;background:linear-gradient(135deg,#123553,#0F2740);border:1px solid var(--line2);border-radius:12px;padding:20px 22px}
+.ex-result .lbl{font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);font-weight:600}
+.ex-result .v{font-family:"Source Serif 4",Georgia,serif;font-size:1.45rem;font-weight:700;color:#fff}
+.ex-result .v.g{color:var(--green)}
+.ex-result .arrow{font-size:1.6rem;color:var(--green)}
+.ex-result p{font-size:.9rem;color:#C9D6E3}
+@media(max-width:900px){.ex-result{grid-template-columns:1fr auto 1fr}.ex-result p{grid-column:1/-1}}
+@media(max-width:640px){
+  .ex-tabs{flex-wrap:nowrap;overflow-x:auto;margin:0 -20px 18px;padding:0 20px 6px;scrollbar-width:none}
+  .ex-tabs::-webkit-scrollbar{display:none}
+  .ex-tabs button{flex:none;padding:10px 14px}
+  .ex-offers{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -20px;padding:14px 20px 8px;scrollbar-width:none}
+  .ex-offers::-webkit-scrollbar{display:none}
+  .eo{flex:0 0 78%;scroll-snap-align:start}
+  .swipe{display:block!important}
+  .ex-result{padding:16px}
+  .ex-result .v{font-size:1.2rem}
+}
+.swipe{display:none;font-size:.8rem;color:var(--dim);margin-top:6px}
+
 /* ===== Mobile polish ===== */
 .hero-grid>*,.split>*,.grid>*,.hot-grid>*{min-width:0}
-html,body{overflow-x:hidden}
+body{overflow-x:clip}
 .flow-m{display:none}
 .tb-short{display:none}
 @media(max-width:640px){
@@ -545,20 +590,17 @@ html,body{overflow-x:hidden}
 
   <section>
     <div class="wrap">
-      <div class="section-head">
-        <p class="kicker">Compare more than the price</p>
-        <h2>Offers, side by side <span class="example-note">Example</span></h2>
-        <p class="lead">The biggest number isn't always the best deal. We line up every offer on the terms that matter to you.</p>
+      <div class="section-head" style="max-width:760px">
+        <p class="kicker">Why sellers use Data Tree Lab</p>
+        <h2>One offer is a price. Four offers is a market. <span class="example-note">Hypothetical examples</span></h2>
+        <p class="lead">Go to one buyer, or to a marketing company that sends you to one buyer, and you get one offer and a deadline. We take your business to the market. Here's what that can look like for four kinds of businesses.</p>
       </div>
-      <div class="offers">
-        <div class="offer"><div class="who">Buyer A</div><div class="amt">$180,000</div>
-          <dl><dt>Paid</dt><dd>One time</dd><dt>Exclusive</dt><dd>Yes, 12 months</dd><dt>Records included</dt><dd>Everything</dd><dt>Deleted after use</dt><dd>Not stated</dd><dt>Decision deadline</dt><dd>48 hours</dd></dl></div>
-        <div class="offer best"><span class="tag">Best fit</span><div class="who">Buyer B</div><div class="amt">$165,000</div>
-          <dl><dt>Paid</dt><dd>One time</dd><dt>Exclusive</dt><dd>No</dd><dt>Records included</dt><dd>Selected systems</dd><dt>Deleted after use</dt><dd>On request</dd><dt>Can sell again later</dt><dd>Yes</dd></dl></div>
-        <div class="offer"><div class="who">Buyer C</div><div class="amt">$60K + $30K/yr</div>
-          <dl><dt>Paid</dt><dd>Upfront + yearly</dd><dt>Exclusive</dt><dd>No</dd><dt>Records included</dt><dd>Monthly updates</dd><dt>Deleted after use</dt><dd>At end of term</dd><dt>Term</dt><dd>3 years</dd></dl></div>
-      </div>
-      <p class="muted" style="font-size:.85rem;margin-top:16px">Illustrative figures only. These are not real offers or a prediction of what your company will receive. Real offers depend on each buyer's review.</p>
+      <div class="ex-tabs" id="ex-tabs"></div>
+      <div class="ex-profile" id="ex-profile"></div>
+      <div class="ex-offers" id="ex-offers"></div>
+      <div class="swipe">Swipe to see all 4 offers →</div>
+      <div class="ex-result" id="ex-result"></div>
+      <p class="muted" style="font-size:.8rem;margin-top:14px">Hypothetical examples to show how competing offers can differ on price and terms. They are not real offers, deals or results and do not predict what your business will receive. Actual offers may be lower, and some businesses receive only one offer or none.</p>
     </div>
   </section>
 
@@ -1289,6 +1331,58 @@ $("pform").addEventListener("submit",e=>{
     if(!ALERT_ENDPOINT)$("x_ok").textContent="Preview mode: the form isn't connected yet, so nothing was sent.";
     $("x_ok").classList.remove("hidden");e.target.querySelector("button").disabled=true;
     send(ALERT_ENDPOINT,{type:"alerts",email:em,role:$("x_role").value,industry:$("x_ind").value,submitted:new Date().toISOString()});});
+})();
+
+
+/* ===== Hypothetical offer examples (homepage) ===== */
+const EXAMPLES=[
+ {tab:"Law Firm",sub:"35 staff · 8 years",profile:"Personal injury & family law firm",detail:"35 staff · 8 years of records · Clio, Outlook, Teams",
+  offers:[
+   {who:"Data Lab A",amt:"$90,000",tot:"One-time payment",tag:"First offer received",cls:"first",rows:[["Exclusive","12 months","bad"],["Records","Everything"],["Deleted after use","Not stated","bad"],["License again later","No","bad"],["Deadline","48 hours","bad"]]},
+   {who:"Data Lab B",amt:"$120,000",tot:"One-time payment",tag:"Best fit",cls:"pick",rows:[["Exclusive","No","good"],["Records","Email + case workflows"],["Deleted after use","On request","good"],["License again later","Yes","good"],["Deadline","14 days"]]},
+   {who:"Data Lab C",amt:"$55K + $25K/yr",tot:"$130,000 over 3 years",rows:[["Exclusive","No","good"],["Records","Monthly updates"],["Deleted after use","At end of term"],["License again later","Yes","good"],["Deadline","21 days"]]},
+   {who:"Data Lab D",amt:"$135,000",tot:"One-time payment",rows:[["Exclusive","24 months","bad"],["Records","Everything + chat"],["Deleted after use","Not stated","bad"],["License again later","No","bad"],["Deadline","7 days"]]}],
+  first:"$90,000",firstNote:"exclusive, 48-hr deadline",best:"$120,000",bestNote:"non-exclusive",why:"Only $15K less than the highest offer, but the firm keeps the right to license its records again and gets a clear deletion promise. That's 33% more than the first offer."},
+ {tab:"HVAC Company",sub:"48 staff · 12 years",profile:"Residential & commercial HVAC contractor",detail:"48 staff · 12 years of records · ServiceTitan, Gmail, Slack, QuickBooks",
+  offers:[
+   {who:"Data Lab A",amt:"$140,000",tot:"One-time payment",tag:"First offer received",cls:"first",rows:[["Exclusive","12 months","bad"],["Records","Everything"],["Deleted after use","Not stated","bad"],["License again later","No","bad"],["Deadline","48 hours","bad"]]},
+   {who:"Data Lab B",amt:"$175,000",tot:"One-time payment",rows:[["Exclusive","No","good"],["Records","ServiceTitan + email"],["Deleted after use","On request","good"],["License again later","Yes","good"],["Deadline","10 days"]]},
+   {who:"Data Lab C",amt:"$80K + $40K/yr",tot:"$200,000 over 3 years",tag:"Best fit",cls:"pick",rows:[["Exclusive","No","good"],["Records","Monthly job data"],["Deleted after use","At end of term"],["License again later","Yes","good"],["Deadline","21 days"]]},
+   {who:"Data Lab D",amt:"$190,000",tot:"One-time payment",rows:[["Exclusive","18 months","bad"],["Records","Everything + Slack"],["Deleted after use","Not stated","bad"],["License again later","No","bad"],["Deadline","7 days"]]}],
+  first:"$140,000",firstNote:"exclusive, 48-hr deadline",best:"$200,000",bestNote:"over 3 years, non-exclusive",why:"The owner chose ongoing yearly payments for fresh job data, plus freedom to license to others. That's 43% more than the first offer over three years."},
+ {tab:"CPA Firm",sub:"22 staff · 10 years",profile:"Tax & bookkeeping practice",detail:"22 staff · 10 years of records · QuickBooks, Karbon, Outlook",
+  offers:[
+   {who:"Data Lab A",amt:"$60,000",tot:"One-time payment",tag:"First offer received",cls:"first",rows:[["Exclusive","12 months","bad"],["Records","Everything"],["Client data","Included","bad"],["License again later","No","bad"],["Deadline","72 hours","bad"]]},
+   {who:"Data Lab B",amt:"$72,000",tot:"One-time payment",tag:"Best fit",cls:"pick",rows:[["Exclusive","No","good"],["Records","Workflows only"],["Client data","Excluded","good"],["License again later","Yes","good"],["Deadline","14 days"]]},
+   {who:"Data Lab C",amt:"$45K + $15K/yr",tot:"$75,000 over 2 years",rows:[["Exclusive","No","good"],["Records","Quarterly updates"],["Client data","Excluded","good"],["License again later","Yes","good"],["Deadline","30 days"]]},
+   {who:"Data Lab D",amt:"$85,000",tot:"One-time payment",rows:[["Exclusive","12 months","bad"],["Records","Everything + client email"],["Client data","Included","bad"],["License again later","No","bad"],["Deadline","5 days"]]}],
+  first:"$60,000",firstNote:"exclusive, client data included",best:"$72,000",bestNote:"non-exclusive, client data excluded",why:"Not the biggest number, but the firm's client information stays out of the deal and it can license again later. That's 20% more than the first offer, with far less risk."},
+ {tab:"Medical Group",sub:"60 staff · 7 years",profile:"Multi-location medical practice (admin records only)",detail:"60 staff · 7 years of records · Teams, SharePoint, scheduling & billing workflows",
+  offers:[
+   {who:"Data Lab A",amt:"$150,000",tot:"One-time payment",tag:"First offer received",cls:"first",rows:[["Exclusive","24 months","bad"],["Records","All admin"],["Deleted after use","Not stated","bad"],["License again later","No","bad"],["Deadline","48 hours","bad"]]},
+   {who:"Data Lab B",amt:"$210,000",tot:"One-time payment",tag:"Best fit",cls:"pick",rows:[["Exclusive","12 months"],["Records","Scheduling + billing"],["Deleted after use","At end of term","good"],["License again later","After 12 months","good"],["Deadline","14 days"]]},
+   {who:"Data Lab C",amt:"$95K + $45K/yr",tot:"$230,000 over 3 years",rows:[["Exclusive","No","good"],["Records","Monthly updates"],["Deleted after use","At end of term"],["License again later","Yes","good"],["Deadline","21 days"]]},
+   {who:"Data Lab D",amt:"$180,000",tot:"One-time payment",rows:[["Exclusive","No","good"],["Records","All admin"],["Deleted after use","On request","good"],["License again later","Yes","good"],["Deadline","10 days"]]}],
+  first:"$150,000",firstNote:"24-month exclusive, 48-hr deadline",best:"$210,000",bestNote:"upfront, shorter exclusivity",why:"The group wanted the most cash up front with a shorter exclusive period and a firm deletion date. That's 40% more than the first offer. No patient health information is ever included."},
+];
+(function(){
+  let cur=0;
+  const tabs=$("ex-tabs");
+  tabs.innerHTML=EXAMPLES.map((e,i)=>`<button data-i="${i}" class="${i===0?"on":""}">${e.tab}<small>${e.sub}</small></button>`).join("");
+  tabs.addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;cur=+b.dataset.i;tabs.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));show();});
+  function show(){
+    const e=EXAMPLES[cur];
+    $("ex-profile").innerHTML=`<div><b>${e.profile}</b><br><span>${e.detail}</span></div><span style="color:var(--green);font-weight:600">4 offers received</span>`;
+    $("ex-offers").innerHTML=e.offers.map(o=>`<div class="eo ${o.cls||""}">${o.tag?`<span class="tag">${o.tag}</span>`:""}
+      <div class="who">${o.who}</div><div class="amt">${o.amt}</div><div class="tot">${o.tot}</div>
+      <dl>${o.rows.map(r=>`<dt>${r[0]}</dt><dd class="${r[2]||""}">${r[1]}</dd>`).join("")}</dl></div>`).join("");
+    $("ex-offers").scrollLeft=0;
+    $("ex-result").innerHTML=`<div><div class="lbl">First offer</div><div class="v">${e.first}</div><div style="font-size:.8rem;color:var(--muted)">${e.firstNote}</div></div>
+      <div class="arrow">→</div>
+      <div><div class="lbl">Chose instead</div><div class="v g">${e.best}</div><div style="font-size:.8rem;color:var(--muted)">${e.bestNote}</div></div>
+      <p>${e.why}</p>`;
+  }
+  show();
 })();
 
 if(SCHEDULE_URL){$("cal-link").href=SCHEDULE_URL;$("cal-wrap").classList.remove("hidden")}
