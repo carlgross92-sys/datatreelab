@@ -237,6 +237,104 @@ footer ul{list-style:none;display:grid;gap:8px}
 .x-note{font-size:.78rem;color:var(--dim);margin-top:18px;line-height:1.6}
 .xbadge{display:inline-block;background:#F2A65A;color:#0B1A2B;font-size:.68rem;font-weight:700;border-radius:4px;padding:2px 6px;margin-left:6px;vertical-align:2px}
 
+
+/* ===== Mobile polish ===== */
+.hero-grid>*,.split>*,.grid>*,.hot-grid>*{min-width:0}
+html,body{overflow-x:hidden}
+.flow-m{display:none}
+.tb-short{display:none}
+@media(max-width:640px){
+  body{font-size:15.5px}
+  .wrap{padding:0 20px}
+  .topbar{font-size:.84rem;padding:8px 14px}
+  .tb-long{display:none}.tb-short{display:inline}
+  .nav{height:62px}
+  .links{top:62px}
+  .logo{font-size:1.12rem}.logo svg{width:28px;height:28px}
+  section{padding:52px 0}
+  .hero{padding:40px 0 44px}
+  h1{font-size:2.35rem;line-height:1.1}
+  h2{font-size:1.65rem;line-height:1.15}
+  p.lead{font-size:1.02rem;line-height:1.6}
+  .cta{flex-direction:column;gap:10px;margin-top:24px}
+  .cta .btn,.form-nav .btn{width:100%}
+  .btn{padding:14px 18px;font-size:.98rem;text-align:center}
+  .assure{flex-direction:column;gap:6px;margin-top:18px}
+  .section-head{margin-bottom:28px}
+  .kicker{font-size:.74rem}
+  .flow{display:none}
+  .flow-m{display:block}
+  .banner-cta{padding:28px 22px}
+  .banner-cta .btn{width:100%}
+  .banner-cta>div:last-child{width:100%}
+  .card{padding:20px}
+  /* records grid: compact 2-up tiles */
+  .sys-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .sys{flex-direction:column;gap:8px;padding:14px}
+  .sys p{display:none}
+  .sys h3{font-size:.92rem}
+  .sys .tools{font-size:.74rem;margin-top:2px}
+  .sys .ico{width:30px;height:30px}
+  .tip{font-size:.9rem;padding:14px 16px}
+  .marquee{padding:20px 0}
+  .track span{font-size:.92rem}
+  .offers{gap:22px}
+  .offer .amt{font-size:1.55rem}
+  /* exchange */
+  .x-hero{padding:40px 0 28px}
+  .x-stats{gap:10px;margin-top:22px}
+  .x-stat{padding:14px}
+  .x-stat b{font-size:1.4rem}
+  .x-stat span{font-size:.78rem;line-height:1.45;display:block}
+  .x-filters{flex-wrap:nowrap;overflow-x:auto;margin-left:-20px;margin-right:-20px;padding:0 20px 6px;scrollbar-width:none}
+  .x-filters::-webkit-scrollbar{display:none}
+  .x-filters button{flex:none}
+  .ip .pb{padding:18px}
+  .ip h3{font-size:1.3rem}
+  .ip .meta{grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+  .ip .meta div{padding:8px 10px}
+  .ip .meta b{font-size:.9rem}
+  .ip .meta span{font-size:.64rem}
+  .ip .line{font-size:.88rem}
+  .ip .pf{padding:12px 18px}
+  .brow{grid-template-columns:118px 1fr 24px;font-size:.86rem}
+  .deal .amt{min-width:84px;font-size:1.1rem}
+  .alert-box{padding:24px 20px}
+  .form-card{padding:20px}
+  .page-hero{padding:44px 0 36px}
+  .page-hero h1{font-size:2rem}
+  /* footer */
+  .foot-grid{grid-template-columns:1fr 1fr;gap:24px 16px}
+  .foot-grid>div:first-child{grid-column:1/-1}
+  footer{padding:40px 0 24px}
+}
+/* mobile flow diagram */
+.flow-m{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+.fm-label{font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-bottom:8px}
+.fm-recs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.fm-recs div{display:flex;align-items:center;gap:8px;background:var(--panel2);border:1px solid var(--line2);border-radius:10px;padding:9px 10px;font-size:.84rem;font-weight:600;color:#fff}
+.fm-recs svg{width:16px;height:16px;color:var(--green);flex:none}
+.fm-arrow{display:flex;justify-content:center;margin:10px 0;position:relative;height:30px}
+.fm-arrow::before{content:"";width:2px;height:100%;background:linear-gradient(var(--line2),var(--green))}
+.fm-arrow i{position:absolute;width:8px;height:8px;border-radius:50%;background:var(--green);left:calc(50% - 4px);animation:drop 1.6s linear infinite}
+@keyframes drop{from{top:0;opacity:0}20%{opacity:1}to{top:26px;opacity:0}}
+.fm-hub{display:flex;align-items:center;gap:14px;justify-content:center}
+.fm-hub .c{width:64px;height:64px;border-radius:50%;border:2px solid var(--green);display:grid;place-items:center;background:var(--bg);box-shadow:0 0 0 6px rgba(60,196,143,.08)}
+.fm-hub b{display:block;color:#fff;font-size:1rem}
+.fm-hub small{color:var(--muted);font-size:.8rem}
+.fm-buyers{display:grid;gap:8px}
+.fm-buyers>div{display:flex;justify-content:space-between;align-items:center;background:var(--panel2);border:1px solid var(--line2);border-radius:10px;padding:10px 12px}
+.fm-buyers span{font-size:.78rem;color:var(--muted)}
+.fm-buyers strong{color:#fff;font-size:1.02rem;display:block}
+.fm-buyers em{font-style:normal;font-size:.74rem;color:var(--muted);text-align:right;white-space:nowrap;margin-left:10px}
+.fm-buyers .best{border:2px solid var(--green)}
+.fm-buyers .best em{color:var(--green);font-weight:600}
+.fm-buyers>div{opacity:0;animation:pop 9s infinite}
+.fm-buyers>div:nth-child(1){animation-delay:.6s}.fm-buyers>div:nth-child(2){animation-delay:1.4s}.fm-buyers>div:nth-child(3){animation-delay:2.2s}
+@keyframes pop{0%{opacity:0;transform:translateY(6px)}6%,90%{opacity:1;transform:none}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.fm-buyers>div{animation:none;opacity:1}.fm-arrow i{animation:none}}
+.fm-note{font-size:.68rem;color:var(--dim);text-align:right;margin-top:8px}
+
 .legal{border-top:1px solid #1B2E44;margin-top:36px;padding-top:20px;font-size:.76rem;line-height:1.6;color:#7F91A5}
 </style>
 </head>
@@ -265,7 +363,7 @@ footer ul{list-style:none;display:grid;gap:8px}
   </defs>
 </svg>
 
-<div class="topbar">Know business owners? Partner with us and get paid on completed deals. <a href="#partners">Become a Referral Partner →</a></div>
+<div class="topbar"><span class="tb-long">Know business owners? Partner with us and get paid on completed deals. </span><span class="tb-short">Know business owners? </span><a href="#partners">Become a Referral Partner →</a></div>
 <header>
   <div class="wrap nav">
     <a href="#home" class="logo" aria-label="Data Tree Lab home">
@@ -354,6 +452,25 @@ footer ul{list-style:none;display:grid;gap:8px}
           </g>
           <text x="600" y="414" text-anchor="end" fill="#7A8DA2" font-family="Inter, sans-serif" font-size="10">Illustration only · not real offers</text>
         </svg>
+      </div>
+      <div class="flow-m" aria-label="Your business records go through Data Tree to several buyers, who each make an offer">
+        <div class="fm-label">Your business</div>
+        <div class="fm-recs">
+          <div><svg><use href="#i-mail"/></svg>Email</div>
+          <div><svg><use href="#i-chat"/></svg>Team chat</div>
+          <div><svg><use href="#i-users"/></svg>Customer records</div>
+          <div><svg><use href="#i-check"/></svg>Jobs &amp; invoices</div>
+        </div>
+        <div class="fm-arrow"><i></i></div>
+        <div class="fm-hub"><div class="c"><svg width="40" height="40" style="color:#E3EAF1"><use href="#tree"/></svg></div><div><b>Data Tree shops it</b><small>Names &amp; personal info removed</small></div></div>
+        <div class="fm-arrow"><i></i></div>
+        <div class="fm-label">Buyers compete</div>
+        <div class="fm-buyers">
+          <div><div><span>Buyer A · AI lab</span><strong>$180,000</strong></div><em>Exclusive · 48 hrs</em></div>
+          <div class="best"><div><span>Buyer B · Data company</span><strong>$165,000</strong></div><em>✓ Best fit</em></div>
+          <div><div><span>Buyer C · Licensing firm</span><strong>$60K + $30K/yr</strong></div><em>Non-exclusive</em></div>
+        </div>
+        <div class="fm-note">Illustration only · not real offers</div>
       </div>
     </div>
   </section>
@@ -1135,7 +1252,7 @@ $("pform").addEventListener("submit",e=>{
     $("posters").innerHTML=list.map(p=>`<div class="ip">
       <div class="ph"><span class="rank">WANTED · #${p.rank}</span>${heat(p.heat)}</div>
       <div class="pb"><h3>${p.name}</h3><div class="targets">${p.targets}</div>
-        <div class="meta"><div><span>Size</span><b>${p.size}</b></div><div><span>History</span><b>${p.years}</b></div><div><span>Data labs</span><b>${p.labs.length} matching</b></div></div>
+        <div class="meta"><div><span>Size</span><b>${p.size}</b></div><div><span>History</span><b>${p.years}</b></div><div><span>Data labs</span><b>${p.labs.length}</b></div></div>
         <dl><dt>Ask for</dt><dd>${p.ask}</dd><dt>Good-lead software</dt><dd>${p.software}</dd><dt>Where to find</dt><dd>${p.find}</dd></dl>
         <div class="line">"${p.line}"</div>
         <div class="watch">⚠ ${p.watch}</div></div>
