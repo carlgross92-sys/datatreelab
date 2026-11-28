@@ -239,6 +239,34 @@ footer ul{list-style:none;display:grid;gap:8px}
 
 
 
+
+.rq-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.sample-pill{display:inline-block;background:rgba(242,207,115,.12);border:1px solid rgba(242,207,115,.4);color:#F2CF73;font-size:.72rem;font-weight:700;padding:3px 9px;border-radius:4px;letter-spacing:.04em;vertical-align:middle}
+.ip .req{font-size:.78rem;color:var(--muted);font-weight:600;letter-spacing:.03em}
+.ip .budget{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:12px 0 2px}
+.ip .budget b{font-family:"Source Serif 4",Georgia,serif;font-size:1.6rem;color:var(--green);line-height:1.1}
+.ip .budget span{font-size:.82rem;color:var(--muted)}
+.slots{margin:12px 0 4px}
+.slots .bar{height:8px;border-radius:6px;background:var(--bg);border:1px solid var(--line);overflow:hidden}
+.slots .bar i{display:block;height:100%;background:linear-gradient(90deg,#F2A65A,#F2CF73)}
+.slots .t{display:flex;justify-content:space-between;font-size:.78rem;color:var(--muted);margin-top:5px}
+.slots .t b{color:#fff}
+.ip details{margin-top:14px;border:1px solid var(--line);border-radius:10px;padding:0 14px;background:var(--bg)}
+.ip details summary{font-size:.9rem;padding:12px 0;color:#fff}
+.ip details[open]{padding-bottom:14px}
+.ip details .line{margin-top:10px}
+.newdot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-right:6px;vertical-align:1px;box-shadow:0 0 0 3px rgba(60,196,143,.18)}
+
+
+.wp{text-align:center;padding:6px 0 16px;border-bottom:1px dashed var(--line2);margin-bottom:14px}
+.wp .w{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:2.1rem;letter-spacing:.22em;color:#F2CF73;line-height:1;padding-left:.22em}
+.wp h3{margin:10px 0 2px!important;font-size:1.45rem}
+.wp .targets{font-size:.88rem}
+.wp .pay{margin-top:14px;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.wp .upto{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:2.5rem;color:var(--green);line-height:1.05;margin-top:2px}
+.wp .typ{font-size:.82rem;color:var(--muted);margin-top:4px}
+@media(max-width:640px){.wp .w{font-size:1.7rem}.ip .ph .rank{white-space:nowrap;font-size:.74rem}.ip .ph .heat>span{display:none}.wp .upto{font-size:2.1rem}.wp h3{font-size:1.25rem}}
+
 /* ===== Offer examples ===== */
 .ex-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
 .ex-tabs button{background:var(--panel);border:1px solid var(--line2);color:var(--ink);border-radius:10px;padding:12px 16px;font:inherit;font-size:.95rem;cursor:pointer;text-align:left;line-height:1.3}
@@ -853,7 +881,7 @@ body{overflow-x:clip}
       <h1 style="font-size:clamp(2.2rem,4.8vw,3.4rem)">What AI buyers want right now.</h1>
       <p class="lead" style="margin-top:14px">The wanted board for business owners, sales reps and referral partners. See which buyers are looking for which kinds of businesses, what they say they pay, and the latest deals. Check back weekly.</p>
       <div class="x-stats">
-        <div class="x-stat"><b>12</b><span>business types on the wanted board</span></div>
+        <div class="x-stat"><b>12</b><span>open buyer requests (sample)</span></div>
         <div class="x-stat"><b>$1B</b><span>committed by one buyer (micro1) for company data over 12 months</span></div>
         <div class="x-stat"><b>$10M</b><span>Google's court-approved purchase of Spirit Airlines' data, Nov 2026</span></div>
         <div class="x-stat"><b>Email + Chat + CRM</b><span>the most-requested combination</span></div>
@@ -865,13 +893,13 @@ body{overflow-x:clip}
   <section style="padding-top:48px">
     <div class="wrap">
       <div style="display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap">
-        <div><p class="kicker">Wanted posters · Who to call today</p><h2>The 12 business types data labs want most</h2>
-        <p class="muted" style="margin-top:8px;max-width:640px">Your daily call list. Each poster tells you exactly which businesses to contact, who to ask for, what software to listen for, and what to say.</p></div>
+        <div><p class="kicker">Open requests · Wanted today</p><h2>What data labs are looking for today <span class="sample-pill">SAMPLE LISTINGS</span></h2>
+        <p class="muted" style="margin-top:8px;max-width:660px">Live buyer requests, posted by the data labs we work with. Each one tells you exactly which businesses to contact, who to ask for, what software to listen for, and what to say.</p></div>
         <a href="#partners" class="btn btn-primary">Refer a Business</a>
       </div>
       <div class="x-filters" id="x-filters" style="margin-top:22px"></div>
       <div class="ind-posters" id="posters"></div>
-      <p class="x-note">"Matching data labs" are buyer programs we track whose published requirements include this kind of business. Demand ratings are Data Tree Lab's assessment based on those programs. Buyer names are kept private. Nothing here is an offer, and no payment is guaranteed.</p>
+      <p class="x-note"><b style="color:#F2CF73">Sample listings:</b> these requests show how the Exchange will look once buyers post requests through Data Tree Lab. They are examples, not live requests or offers. Buyer names are kept private, and no payment is guaranteed.</p>
     </div>
   </section>
 
@@ -1102,66 +1130,42 @@ const X_UPDATED="Nov 21, 2026";
 
 /* Industry wanted posters: the 12 business types to target. labs = Data Lab numbers whose published rules include this type. */
 const IND_POSTERS=[
- {name:"Law Firms",cat:"pro",heat:5,targets:"Personal injury, family law, estate planning, business, real estate and employment firms",size:"10+ staff",years:"3+ yrs",labs:[1,2,3,4,5,6,7],
-  ask:"Managing partner, firm administrator or office manager",software:"Clio, MyCase, PracticePanther, Filevine, Outlook or Gmail, Teams",
-  find:"State bar directory, Avvo, Martindale, Google Maps \"law firm near me\", local bar association events",
-  line:"Your firm's case workflows, not client files, are something AI companies are paying for. Can I show you what firms your size are being offered?",
-  watch:"Privileged and client-confidential material is always excluded."},
- {name:"Accounting & CPA Firms",cat:"pro",heat:5,targets:"CPA firms, bookkeeping firms, tax practices, fractional CFO firms",size:"15+ staff",years:"3+ yrs",labs:[1,2,3,4,5,6,7],
-  ask:"Managing partner or practice owner",software:"QuickBooks, Karbon, Canopy, CCH, Thomson Reuters, Drata, Outlook",
-  find:"State CPA society directory, Google Maps, LinkedIn \"managing partner CPA\", local chamber of commerce",
-  line:"AI companies want to learn how real accounting firms run tax season and client engagements. Your process records could be worth real money.",
-  watch:"Client tax returns and financial account details are excluded."},
- {name:"Medical & Dental Practices",cat:"health",heat:4,targets:"Multi-provider medical groups, dental groups, physical therapy, chiropractic, med spas",size:"15+ staff",years:"3+ yrs",labs:[1,2,3,4,5,6,7],
-  ask:"Practice owner, practice manager or office administrator",software:"Athenahealth, eClinicalWorks, Dentrix, Open Dental, Kareo, Weave",
-  find:"Google Maps by specialty, state medical or dental board lookups, healthcare MSO and DSO directories",
-  line:"We help practices license their admin workflows (scheduling, billing, operations), never patient records, to AI companies.",
-  watch:"Patient health information (HIPAA) is never included. Admin and operations only."},
- {name:"Insurance Agencies & Financial Advisors",cat:"pro",heat:4,targets:"Independent insurance agencies, wealth management, RIAs, mortgage brokers",size:"15+ staff",years:"3+ yrs",labs:[1,2,3,4,5,6,7],
-  ask:"Agency principal, owner or COO",software:"Applied Epic, AMS360, HawkSoft, Redtail, Wealthbox, Salesforce",
-  find:"State insurance license lookups, Google Maps, LinkedIn \"agency principal\", Trusted Choice directory",
-  line:"Your agency's quoting, servicing and claims workflows are exactly what AI data labs are licensing right now.",
-  watch:"Customer policy and account details are excluded."},
- {name:"HVAC, Plumbing & Electrical Contractors",cat:"trades",heat:4,targets:"Residential and commercial HVAC, plumbing, electrical, roofing and solar contractors",size:"20+ staff",years:"3+ yrs",labs:[1,2,3,4,5,7],
-  ask:"Owner, general manager or operations manager",software:"ServiceTitan, Housecall Pro, Jobber, FieldEdge, QuickBooks",
-  find:"Google Maps, state contractor license board, Angi, BBB, local trade associations (ACCA, PHCC)",
-  line:"Running ServiceTitan or Housecall Pro? Years of dispatch and job records are something AI companies are paying contractors for.",
-  watch:"Customer home addresses and payment details are excluded."},
- {name:"Engineering Firms",cat:"trades",heat:4,targets:"Civil, structural, MEP, environmental and surveying firms",size:"20+ staff",years:"5+ yrs",labs:[1,2,3,4,5,7],
-  ask:"Principal, owner or director of operations",software:"AutoCAD, Revit, Civil 3D, Deltek, Procore, SharePoint",
-  find:"State engineering license board, ACEC member directory, LinkedIn \"principal engineer\", Google Maps",
-  line:"Your project files and design-change history show AI how real engineering gets done. Firms like yours are being paid to license it.",
-  watch:"Check client contracts for confidentiality before sharing project files."},
- {name:"Architecture & Construction Firms",cat:"trades",heat:3,targets:"Architects, general contractors, design-build firms, specialty subcontractors",size:"20+ staff",years:"5+ yrs",labs:[1,2,3,4,5,7],
-  ask:"Owner, principal or project executive",software:"Procore, Buildertrend, AutoCAD, Revit, Bluebeam, Sage",
-  find:"State contractor and architecture boards, AGC and AIA chapters, Google Maps, permit records",
-  line:"Bids, RFIs, change orders and job-site communication are valuable training data. We shop it to several buyers for you.",
-  watch:"Exclude client-confidential drawings where contracts restrict sharing."},
- {name:"Manufacturers",cat:"industrial",heat:3,targets:"Small and mid-size manufacturers, machine shops, fabricators, food and packaging plants",size:"50+ staff",years:"5+ yrs",labs:[1,2,3,4,5,6,7],
-  ask:"Owner, plant manager or COO",software:"Epicor, SAP Business One, NetSuite, Plex, JobBOSS, SharePoint",
-  find:"ThomasNet, state manufacturers associations, Google Maps industrial parks, LinkedIn \"plant manager\"",
-  line:"Your quality files, work orders and ERP history show how real production runs. AI companies are licensing exactly that.",
-  watch:"Trade secrets and customer pricing can be excluded."},
- {name:"Logistics, Trucking & Freight",cat:"industrial",heat:3,targets:"Trucking companies, freight brokers, 3PLs, distribution and warehousing",size:"30+ staff",years:"3+ yrs",labs:[1,2,3,4,5,6,7],
-  ask:"Owner, president or operations director",software:"McLeod, TMW, Samsara, Motive, DAT, Descartes",
-  find:"FMCSA carrier lookup, DAT and Truckstop directories, Google Maps, LinkedIn \"freight broker owner\"",
-  line:"Dispatch, load-planning and customer-service records are in demand from AI data labs. Let us shop yours.",
-  watch:"Driver personal information is excluded."},
- {name:"Real Estate & Property Management",cat:"pro",heat:3,targets:"Brokerages, property management companies, title and escrow offices",size:"20+ staff",years:"3+ yrs",labs:[1,2,3,4,5,6,7],
-  ask:"Broker-owner, managing broker or operations director",software:"AppFolio, Buildium, Yardi, Follow Up Boss, Dotloop, kvCORE",
-  find:"State real estate license lookup, local REALTOR association, Google Maps, NARPM directory",
-  line:"Leasing, maintenance and transaction workflows from your systems are something AI companies want to license.",
-  watch:"Tenant and client personal data are excluded."},
- {name:"Software & Tech Companies",cat:"tech",heat:4,targets:"SaaS companies, IT and managed service providers, dev agencies, closed startups",size:"10+ staff",years:"2+ yrs",labs:[1,2,3,5,7,9],
-  ask:"Founder, CEO or CTO",software:"GitHub, Jira, Slack, Linear, Notion, Zendesk, HubSpot",
-  find:"LinkedIn, Crunchbase, local tech meetups, startup shutdown announcements",
-  line:"Your code history, tickets and Slack are among the most sought-after data in AI right now, even if the company has closed.",
-  watch:"Contractor-written code needs a written IP assignment."},
- {name:"Marketing Agencies & Consulting Firms",cat:"pro",heat:3,targets:"Marketing and ad agencies, management consultants, staffing and recruiting firms",size:"20+ staff",years:"3+ yrs",labs:[1,2,3,4,5,6,7],
-  ask:"Founder, managing director or COO",software:"HubSpot, Asana, Monday, Slack, Google Workspace, Salesforce",
-  find:"Clutch, UpRanked, LinkedIn \"agency owner\", local AMA chapters, Google Maps",
-  line:"Agencies run on email, Slack and project boards: exactly the records AI data labs are paying for.",
-  watch:"Client deliverables under NDA can be excluded."},
+ {req:"REQ-1042",upto:"$500,000",lab:3,posted:"Today",name:"Personal Injury Law Firms",cat:"pro",heat:5,spec:"15–60 staff · 5+ years on Clio, Filevine or MyCase · Any US state",budget:"$80K – $250K",per:"per firm",filled:3,slots:10,days:12,
+  ask:"Managing partner or firm administrator",software:"Clio, Filevine, MyCase, Outlook, Teams",find:"State bar directory, Avvo, Google Maps \"personal injury lawyer\"",
+  line:"A data lab is looking for PI firms your size right now. Your case workflows, not client files, could be worth six figures.",watch:"Privileged client material is always excluded."},
+ {req:"REQ-1039",upto:"$750,000",lab:1,posted:"Today",name:"HVAC & Plumbing Contractors on ServiceTitan",cat:"trades",heat:5,spec:"25+ technicians · 5+ years of job history · Sunbelt & Southwest preferred",budget:"$100K – $300K",per:"per company",filled:4,slots:8,days:9,
+  ask:"Owner or general manager",software:"ServiceTitan (required), QuickBooks, Gmail or Outlook",find:"Google Maps, state contractor license board, ACCA and PHCC member lists",
+  line:"If you've run ServiceTitan for five years, a data lab wants to license your job history. Want to see what it's worth?",watch:"Customer home addresses and payment details are excluded."},
+ {req:"REQ-1037",upto:"$1,000,000",lab:6,posted:"Yesterday",name:"Multi-Location Dental Groups",cat:"health",heat:4,spec:"30+ staff · 3+ locations · Admin & scheduling records only",budget:"$120K – $350K",per:"per group",filled:1,slots:6,days:21,
+  ask:"Owner dentist, COO or group practice manager",software:"Dentrix, Open Dental, Eaglesoft, Weave, Outlook",find:"Google Maps, DSO directories, state dental association",
+  line:"We're placing dental groups' scheduling and billing workflows with AI buyers. Never patient records.",watch:"Patient health information (HIPAA) is never included."},
+ {req:"REQ-1036",upto:"$350,000",lab:4,posted:"Yesterday",name:"CPA & Tax Firms",cat:"pro",heat:5,spec:"15–80 staff · 3+ tax seasons in Karbon, Canopy or CCH",budget:"$60K – $180K",per:"per firm",filled:3,slots:12,days:14,
+  ask:"Managing partner",software:"Karbon, Canopy, CCH Axcess, QuickBooks, Outlook",find:"State CPA society directory, LinkedIn \"managing partner CPA\"",
+  line:"A buyer wants to learn how real firms run tax season. Your engagement workflows could be licensed, with no client returns included.",watch:"Client tax returns and account numbers are excluded."},
+ {req:"REQ-1033",upto:"$400,000",lab:2,posted:"2 days ago",name:"Independent Insurance Agencies",cat:"pro",heat:4,spec:"20+ staff · Applied Epic, AMS360 or HawkSoft · P&C or benefits",budget:"$75K – $200K",per:"per agency",filled:2,slots:8,days:18,
+  ask:"Agency principal or COO",software:"Applied Epic, AMS360, HawkSoft, Salesforce",find:"State insurance license lookup, Trusted Choice directory, Google Maps",
+  line:"Quoting, servicing and claims workflows are what this buyer wants. Agencies your size are a fit.",watch:"Policyholder personal data is excluded."},
+ {req:"REQ-1031",upto:"$1,000,000",lab:5,posted:"2 days ago",name:"Civil & Structural Engineering Firms",cat:"trades",heat:4,spec:"20+ engineers · 5+ years of AutoCAD/Revit project history",budget:"$150K – $400K",per:"per firm",filled:2,slots:5,days:16,
+  ask:"Principal or director of operations",software:"AutoCAD, Civil 3D, Revit, Deltek, SharePoint",find:"State engineering board, ACEC member directory, LinkedIn",
+  line:"Your design-change history is rare data. A buyer is paying engineering firms to license it.",watch:"Check client contracts before sharing project files."},
+ {req:"REQ-1029",upto:"$300,000",lab:7,posted:"3 days ago",name:"Closed or Winding-Down SaaS Startups",cat:"tech",heat:4,spec:"Any size · GitHub + Slack + Jira history · Shut down in the last 3 years",budget:"$25K – $150K",per:"per company",filled:6,slots:15,days:30,
+  ask:"Former founder, CEO or CTO",software:"GitHub, Slack, Jira, Linear, Notion",find:"LinkedIn \"former founder\", startup shutdown posts, Crunchbase",
+  line:"Your old startup's code and Slack history could still pay out, even years after shutting down.",watch:"Contractor code needs a signed IP assignment."},
+ {req:"REQ-1027",upto:"$500,000",lab:1,posted:"3 days ago",name:"Freight Brokers & 3PLs",cat:"industrial",heat:3,spec:"30+ staff · McLeod, TMW or Descartes · 3+ years",budget:"$90K – $250K",per:"per company",filled:1,slots:6,days:20,
+  ask:"Owner or VP of operations",software:"McLeod, TMW, Descartes, DAT, Samsara",find:"FMCSA lookup, DAT directory, LinkedIn \"freight broker owner\"",
+  line:"A data lab wants real dispatch and load-planning records. Brokerages like yours are on its list.",watch:"Driver personal information is excluded."},
+ {req:"REQ-1024",upto:"$400,000",lab:6,posted:"4 days ago",name:"Property Management Companies",cat:"pro",heat:3,spec:"500+ units under management · AppFolio, Buildium or Yardi",budget:"$70K – $200K",per:"per company",filled:2,slots:8,days:25,
+  ask:"Owner or director of operations",software:"AppFolio, Buildium, Yardi, Outlook",find:"NARPM directory, Google Maps, state real estate license lookup",
+  line:"Leasing and maintenance workflows are in demand. Companies managing 500+ units are a fit.",watch:"Tenant personal data is excluded."},
+ {req:"REQ-1022",upto:"$1,200,000",lab:3,posted:"5 days ago",name:"Commercial General Contractors",cat:"trades",heat:3,spec:"$20M+ annual volume · Procore · 5+ years of RFIs & change orders",budget:"$150K – $450K",per:"per company",filled:1,slots:4,days:19,
+  ask:"Owner, president or project executive",software:"Procore, Bluebeam, Sage, Outlook",find:"AGC chapter directory, permit records, Google Maps",
+  line:"Your RFIs, change orders and job-site communication are exactly what this buyer is paying for.",watch:"Client-confidential drawings can be excluded."},
+ {req:"REQ-1019",upto:"$350,000",lab:2,posted:"6 days ago",name:"Marketing & Creative Agencies",cat:"pro",heat:3,spec:"20–100 staff · HubSpot + Slack + Asana or Monday",budget:"$60K – $180K",per:"per agency",filled:5,slots:10,days:11,
+  ask:"Founder or managing director",software:"HubSpot, Slack, Asana, Monday, Google Workspace",find:"Clutch, LinkedIn \"agency owner\", local AMA chapter",
+  line:"Agencies run on exactly the records AI labs want: email, Slack and project boards.",watch:"Client work under NDA can be excluded."},
+ {req:"REQ-1016",upto:"$2,000,000",lab:8,posted:"1 week ago",name:"Mid-Size Manufacturers",cat:"industrial",heat:4,spec:"50–500 staff · ERP (Epicor, NetSuite, Plex) + quality records",budget:"$200K – $600K",per:"per company",filled:1,slots:5,days:28,
+  ask:"Owner, plant manager or COO",software:"Epicor, NetSuite, Plex, SAP Business One, SharePoint",find:"ThomasNet, state manufacturers association, LinkedIn \"plant manager\"",
+  line:"Work orders, quality files and ERP history from real plants are what this buyer is paying top dollar for.",watch:"Trade secrets and customer pricing can be excluded."},
 ];
 
 const POSTERS=[
@@ -1295,7 +1299,7 @@ $("pform").addEventListener("submit",e=>{
   $("x-updated").textContent=X_UPDATED;
   const tick=DEALS.map(d=>`<span><b>${d[0]}</b> ${d[1].replace(/<[^>]+>/g,"")}<i>${d[2]}</i></span>`).join("");
   $("x-ticker").innerHTML=tick+tick;
-  const F=[["all","All 12"],["pro","Professional services"],["health","Healthcare"],["trades","Trades & construction"],["industrial","Industrial"],["tech","Tech"]];
+  const F=[["all","All requests"],["pro","Professional services"],["health","Healthcare"],["trades","Trades & construction"],["industrial","Industrial"],["tech","Tech"]];
   let cur="all";
   $("x-filters").innerHTML=F.map(f=>`<button data-f="${f[0]}" class="${f[0]==="all"?"on":""}">${f[1]}</button>`).join("");
   $("x-filters").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.f;
@@ -1304,13 +1308,21 @@ $("pform").addEventListener("submit",e=>{
   function draw(){
     const list=IND_POSTERS.map((p,i)=>({...p,rank:i+1})).filter(p=>cur==="all"||p.cat===cur);
     $("posters").innerHTML=list.map(p=>`<div class="ip">
-      <div class="ph"><span class="rank">WANTED · #${p.rank}</span>${heat(p.heat)}</div>
-      <div class="pb"><h3>${p.name}</h3><div class="targets">${p.targets}</div>
-        <div class="meta"><div><span>Size</span><b>${p.size}</b></div><div><span>History</span><b>${p.years}</b></div><div><span>Data labs</span><b>${p.labs.length}</b></div></div>
-        <dl><dt>Ask for</dt><dd>${p.ask}</dd><dt>Good-lead software</dt><dd>${p.software}</dd><dt>Where to find</dt><dd>${p.find}</dd></dl>
-        <div class="line">"${p.line}"</div>
-        <div class="watch">⚠ ${p.watch}</div></div>
-      <div class="pf"><span>Wanted by Data Labs ${p.labs.join(", ")}</span><a href="#partners" class="btn btn-primary">Refer One</a></div>
+      <div class="ph"><span class="rank">${p.req} · DATA LAB ${p.lab}</span>${heat(p.heat)}</div>
+      <div class="pb">
+        <div class="rq-top"><span class="req"><span class="newdot"></span>Posted ${p.posted}</span><span class="req">Closes in ${p.days} days</span></div>
+        <div class="wp">
+          <div class="w">WANTED</div>
+          <h3>${p.name}</h3><div class="targets">${p.spec}</div>
+          <div class="pay">Willing to pay up to</div>
+          <div class="upto">${p.upto}</div>
+          <div class="typ">Typical range ${p.budget} ${p.per}</div>
+        </div>
+        <div class="slots"><div class="bar"><i style="width:${p.filled/p.slots*100}%"></i></div><div class="t"><span><b>${p.slots-p.filled}</b> of ${p.slots} spots open</span><span>${p.filled} filled</span></div></div>
+        <dl style="margin-top:14px"><dt>Ask for</dt><dd>${p.ask}</dd><dt>Listen for</dt><dd>${p.software}</dd><dt>Where to find</dt><dd>${p.find}</dd></dl>
+        <details><summary>What to say</summary><div class="line">"${p.line}"</div><div class="watch">⚠ ${p.watch}</div></details>
+      </div>
+      <div class="pf"><span>Request ${p.req}</span><a href="#partners" class="btn btn-primary">Refer a Match</a></div>
     </div>`).join("");
   }
   draw();
