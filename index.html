@@ -222,6 +222,8 @@ footer ul{list-style:none;display:grid;gap:8px}
 .hot-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 @media(max-width:860px){.hot-grid{grid-template-columns:1fr}}
 .bars{display:grid;gap:12px;margin-top:8px}
+.home-bars{grid-template-columns:1fr 1fr;column-gap:48px}
+@media(max-width:760px){.home-bars{grid-template-columns:1fr}}
 .brow{display:grid;grid-template-columns:150px 1fr 40px;gap:12px;align-items:center;font-size:.92rem}
 .btrack{height:10px;border-radius:6px;background:var(--bg);overflow:hidden;border:1px solid var(--line)}
 .bfill{height:100%;background:linear-gradient(90deg,#139466,#3CC48F);border-radius:6px}
@@ -572,6 +574,18 @@ body{overflow-x:clip}
       <div class="banner-cta" style="background:linear-gradient(135deg,#1B3A2E,#0F2740)">
         <div><p class="kicker" style="margin-bottom:6px">The Exchange</p><h2 style="font-size:1.8rem">See what data labs are looking for right now.</h2><p style="color:#B7C3CF;margin-top:8px">Wanted posters, published price ranges, hot data types and the latest big deals. Updated weekly.</p></div>
         <a href="#exchange" class="btn btn-white">Open The Exchange →</a>
+      </div>
+    </div>
+  </section>
+  <section style="padding:28px 0 0">
+    <div class="wrap">
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap">
+          <div><p class="kicker">Hot data types</p><h3 style="font-size:1.3rem">What buyers ask for most</h3>
+          <p class="muted" style="font-size:.88rem;margin-top:4px">Number of buyer and broker programs we track that name each one.</p></div>
+          <a href="#exchange" style="font-weight:600;white-space:nowrap">See all on The Exchange →</a>
+        </div>
+        <div class="bars home-bars" id="h-types" style="margin-top:18px"></div>
       </div>
     </div>
   </section>
@@ -1396,6 +1410,7 @@ const EXAMPLES=[
   show();
 })();
 
+(function(){const m=Math.max(...TYPES.map(a=>a[1]));$("h-types").innerHTML=TYPES.map(a=>`<div class="brow"><span>${a[0]}</span><div class="btrack"><div class="bfill" style="width:${a[1]/m*100}%"></div></div><em>${a[1]}</em></div>`).join("")})();
 if(SCHEDULE_URL){$("cal-link").href=SCHEDULE_URL;$("cal-wrap").classList.remove("hidden")}
 $("sform").addEventListener("submit",e=>{
   e.preventDefault();
